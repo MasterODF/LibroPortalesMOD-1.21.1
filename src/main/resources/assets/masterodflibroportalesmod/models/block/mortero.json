@@ -1,0 +1,145 @@
+{
+  "parent": "block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "masterodflibroportalesmod:block/mortero_texture",
+    "texture": "masterodflibroportalesmod:block/mortero_texture"
+  },
+  "elements": [
+    {
+      "comment": "Pie (8x8)",
+      "from": [ 4, 0, 4 ],
+      "to": [ 12, 1, 12 ],
+      "faces": {
+        "down": { "uv": [ 0.5, 0.5, 4.5, 4.5 ], "texture": "#texture", "cullface": "down" },
+        "north": { "uv": [ 10.5, 2.5, 14.5, 3 ], "texture": "#texture" },
+        "south": { "uv": [ 10.5, 2.5, 14.5, 3 ], "texture": "#texture" },
+        "west": { "uv": [ 10.5, 2.5, 14.5, 3 ], "texture": "#texture" },
+        "east": { "uv": [ 10.5, 2.5, 14.5, 3 ], "texture": "#texture" }
+      }
+    },
+    {
+      "comment": "Fondo central",
+      "from": [ 4, 1, 3 ],
+      "to": [ 12, 2, 13 ],
+      "faces": {
+        "down": { "uv": [ 0.5, 0, 4.5, 5 ], "texture": "#texture" },
+        "up": { "uv": [ 5.5, 0, 9.5, 5 ], "texture": "#texture" },
+        "north": { "uv": [ 10.5, 2, 14.5, 2.5 ], "texture": "#texture" },
+        "south": { "uv": [ 10.5, 2, 14.5, 2.5 ], "texture": "#texture" },
+        "west": { "uv": [ 10, 2, 15, 2.5 ], "texture": "#texture" },
+        "east": { "uv": [ 10, 2, 15, 2.5 ], "texture": "#texture" }
+      }
+    },
+    {
+      "comment": "Fondo lado oeste",
+      "from": [ 3, 1, 4 ],
+      "to": [ 4, 2, 12 ],
+      "faces": {
+        "down": { "uv": [ 0, 0.5, 0.5, 4.5 ], "texture": "#texture" },
+        "north": { "uv": [ 14.5, 2, 15, 2.5 ], "texture": "#texture" },
+        "south": { "uv": [ 10, 2, 10.5, 2.5 ], "texture": "#texture" },
+        "west": { "uv": [ 10.5, 2, 14.5, 2.5 ], "texture": "#texture" }
+      }
+    },
+    {
+      "comment": "Fondo lado este",
+      "from": [ 12, 1, 4 ],
+      "to": [ 13, 2, 12 ],
+      "faces": {
+        "down": { "uv": [ 4.5, 0.5, 5, 4.5 ], "texture": "#texture" },
+        "north": { "uv": [ 10, 2, 10.5, 2.5 ], "texture": "#texture" },
+        "south": { "uv": [ 14.5, 2, 15, 2.5 ], "texture": "#texture" },
+        "east": { "uv": [ 10.5, 2, 14.5, 2.5 ], "texture": "#texture" }
+      }
+    },
+    {
+      "comment": "Pared Norte",
+      "from": [ 4, 2, 3 ],
+      "to": [ 12, 6, 4 ],
+      "faces": {
+        "up": { "uv": [ 5.5, 0, 9.5, 0.5 ], "texture": "#texture" },
+        "north": { "uv": [ 10.5, 0, 14.5, 2 ], "texture": "#texture" },
+        "south": { "uv": [ 10.5, 3, 14.5, 5 ], "texture": "#texture" },
+        "west": { "uv": [ 10, 0, 10.5, 2 ], "texture": "#texture" },
+        "east": { "uv": [ 14.5, 0, 15, 2 ], "texture": "#texture" }
+      }
+    },
+    {
+      "comment": "Pared Sur",
+      "from": [ 4, 2, 12 ],
+      "to": [ 12, 6, 13 ],
+      "faces": {
+        "up": { "uv": [ 5.5, 4.5, 9.5, 5 ], "texture": "#texture" },
+        "north": { "uv": [ 10.5, 3, 14.5, 5 ], "texture": "#texture" },
+        "south": { "uv": [ 10.5, 0, 14.5, 2 ], "texture": "#texture" },
+        "west": { "uv": [ 14.5, 0, 15, 2 ], "texture": "#texture" },
+        "east": { "uv": [ 10, 0, 10.5, 2 ], "texture": "#texture" }
+      }
+    },
+    {
+      "comment": "Pared Oeste",
+      "from": [ 3, 2, 4 ],
+      "to": [ 4, 6, 12 ],
+      "faces": {
+        "up": { "uv": [ 5, 0.5, 5.5, 4.5 ], "texture": "#texture" },
+        "north": { "uv": [ 14.5, 0, 15, 2 ], "texture": "#texture" },
+        "south": { "uv": [ 10, 0, 10.5, 2 ], "texture": "#texture" },
+        "west": { "uv": [ 10.5, 0, 14.5, 2 ], "texture": "#texture" },
+        "east": { "uv": [ 10.5, 3, 14.5, 5 ], "texture": "#texture" }
+      }
+    },
+    {
+      "comment": "Pared Este",
+      "from": [ 12, 2, 4 ],
+      "to": [ 13, 6, 12 ],
+      "faces": {
+        "up": { "uv": [ 9.5, 0.5, 10, 4.5 ], "texture": "#texture" },
+        "north": { "uv": [ 10, 0, 10.5, 2 ], "texture": "#texture" },
+        "south": { "uv": [ 14.5, 0, 15, 2 ], "texture": "#texture" },
+        "west": { "uv": [ 10.5, 3, 14.5, 5 ], "texture": "#texture" },
+        "east": { "uv": [ 10.5, 0, 14.5, 2 ], "texture": "#texture" }
+      }
+    },
+    {
+      "comment": "Esquina interior NO",
+      "from": [ 4, 2, 4 ],
+      "to": [ 5, 6, 5 ],
+      "faces": {
+        "up": { "uv": [ 5.5, 0.5, 6, 1 ], "texture": "#texture" },
+        "south": { "uv": [ 10.5, 3, 11, 5 ], "texture": "#texture" },
+        "east": { "uv": [ 14, 3, 14.5, 5 ], "texture": "#texture" }
+      }
+    },
+    {
+      "comment": "Esquina interior NE",
+      "from": [ 11, 2, 4 ],
+      "to": [ 12, 6, 5 ],
+      "faces": {
+        "up": { "uv": [ 9, 0.5, 9.5, 1 ], "texture": "#texture" },
+        "south": { "uv": [ 14, 3, 14.5, 5 ], "texture": "#texture" },
+        "west": { "uv": [ 10.5, 3, 11, 5 ], "texture": "#texture" }
+      }
+    },
+    {
+      "comment": "Esquina interior SO",
+      "from": [ 4, 2, 11 ],
+      "to": [ 5, 6, 12 ],
+      "faces": {
+        "up": { "uv": [ 5.5, 4, 6, 4.5 ], "texture": "#texture" },
+        "north": { "uv": [ 14, 3, 14.5, 5 ], "texture": "#texture" },
+        "east": { "uv": [ 10.5, 3, 11, 5 ], "texture": "#texture" }
+      }
+    },
+    {
+      "comment": "Esquina interior SE",
+      "from": [ 11, 2, 11 ],
+      "to": [ 12, 6, 12 ],
+      "faces": {
+        "up": { "uv": [ 9, 4, 9.5, 4.5 ], "texture": "#texture" },
+        "north": { "uv": [ 10.5, 3, 11, 5 ], "texture": "#texture" },
+        "west": { "uv": [ 14, 3, 14.5, 5 ], "texture": "#texture" }
+      }
+    }
+  ]
+}

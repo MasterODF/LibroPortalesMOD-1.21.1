@@ -1,6 +1,7 @@
 package net.masterodf.libroportalesmod.item;
 
 import net.masterodf.libroportalesmod.LibroPortalesMod;
+import net.masterodf.libroportalesmod.block.ModBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
@@ -27,6 +28,9 @@ public class ModCreativeModTabs {
                         output.accept(ModItems.POLVO_BODARITA);
                         output.accept(ModItems.RASQUETA);
                         output.accept(ModItems.REGLA);
+                        output.accept(ModBlocks.BODARITA_ORE);
+                        output.accept(ModBlocks.DEEPSLATE_BODARITA_ORE);
+                        output.accept(ModBlocks.MORTERO);
                     }).build());
 
     public static void register(IEventBus eventBus){

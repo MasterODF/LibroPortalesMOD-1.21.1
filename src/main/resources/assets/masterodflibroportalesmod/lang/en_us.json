@@ -1,12 +1,16 @@
 {
   "creativetab.masterodflibroportalesmod.libroportales": "Laura Gallego's Portals",
 
-  "item.masterodflibroportalesmod.bodarita_mineral": "Mineral de bodarita",
-  "item.masterodflibroportalesmod.bodarita_polvo": "Polvo de bodarita",
-  "item.masterodflibroportalesmod.compas": "Compás",
-  "item.masterodflibroportalesmod.frasco_bodarita": "Frasco de bodarita",
-  "item.masterodflibroportalesmod.medidor_vanhar": "Medidor Vanhar",
-  "item.masterodflibroportalesmod.pincel": "Pincel",
-  "item.masterodflibroportalesmod.rasqueta": "Rasqueta",
-  "item.masterodflibroportalesmod.regla": "Regla"
+  "item.masterodflibroportalesmod.bodarita_mineral": "Raw bodarite",
+  "item.masterodflibroportalesmod.bodarita_polvo": "Bodarite dust",
+  "item.masterodflibroportalesmod.compas": "Drawing compass",
+  "item.masterodflibroportalesmod.frasco_bodarita": "Bodarite jar",
+  "item.masterodflibroportalesmod.medidor_vanhar": "Vanhar's Coordinate Measurer",
+  "item.masterodflibroportalesmod.pincel": "Brush",
+  "item.masterodflibroportalesmod.rasqueta": "Scraper",
+  "item.masterodflibroportalesmod.regla": "Ruler",
+
+  "block.masterodflibroportalesmod.bodarita_ore": "Bodarite ore",
+  "block.masterodflibroportalesmod.deepslate_bodarita_ore": "Deepslate bodarite ore",
+  "block.masterodflibroportalesmod.mortero": "Mortar"
 }

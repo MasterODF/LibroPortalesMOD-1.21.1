@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "masterodflibroportalesmod:item/bodarita_mineral"
+    "layer0": "masterodflibroportalesmod:item/medidor_vanhar"
   }
 }

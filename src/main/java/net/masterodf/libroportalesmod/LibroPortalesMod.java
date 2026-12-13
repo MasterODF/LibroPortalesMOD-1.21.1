@@ -1,6 +1,7 @@
 package net.masterodf.libroportalesmod;
 
 import com.mojang.logging.LogUtils;
+import net.masterodf.libroportalesmod.block.ModBlocks;
 import net.masterodf.libroportalesmod.item.ModCreativeModTabs;
 import net.masterodf.libroportalesmod.item.ModItems;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -22,6 +23,7 @@ public class LibroPortalesMod {
 
         ModCreativeModTabs.register(modEventBus);
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         modEventBus.addListener(this::addCreative);
 
@@ -41,6 +43,11 @@ public class LibroPortalesMod {
             event.accept(ModItems.REGLA);
             event.accept(ModItems.MEDIDOR_VANHAR);
             event.accept(ModItems.FRASCO_BODARITA);
+        }
+        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+            event.accept(ModBlocks.MORTERO);
+            event.accept(ModBlocks.DEEPSLATE_BODARITA_ORE);
+            event.accept(ModBlocks.BODARITA_ORE);
         }
     }
 }
