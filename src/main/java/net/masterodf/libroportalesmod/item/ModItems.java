@@ -1,6 +1,7 @@
 package net.masterodf.libroportalesmod.item;
 
 import net.masterodf.libroportalesmod.LibroPortalesMod;
+import net.masterodf.libroportalesmod.item.custom.PincelItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -17,7 +18,7 @@ public class ModItems {
             () -> new Item( new Item.Properties()));
 
     public static final DeferredItem<Item> PINCEL = ITEMS.register("pincel",
-            () -> new Item( new Item.Properties().stacksTo(1)));
+            () -> new PincelItem(new Item.Properties().stacksTo(1)));
 
     public static final DeferredItem<Item> COMPAS = ITEMS.register("compas",
             () -> new Item( new Item.Properties().stacksTo(1)));

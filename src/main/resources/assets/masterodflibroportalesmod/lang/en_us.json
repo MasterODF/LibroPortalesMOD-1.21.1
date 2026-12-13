@@ -12,5 +12,8 @@
 
   "block.masterodflibroportalesmod.bodarita_ore": "Bodarite ore",
   "block.masterodflibroportalesmod.deepslate_bodarita_ore": "Deepslate bodarite ore",
-  "block.masterodflibroportalesmod.mortero": "Mortar"
+  "block.masterodflibroportalesmod.mortero": "Mortar",
+
+  "mensaje.masterodflibroportalesmod.pincel.sin_espacio": "You need a solid 4x4 wall with air in front of it",
+  "mensaje.masterodflibroportalesmod.pincel.espacio_valido": "Valid space!"
 }

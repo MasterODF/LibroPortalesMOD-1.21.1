@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "masterodflibroportalesmod:bodarita_polvo"
+    },
+    {
+      "item": "masterodflibroportalesmod:bodarita_polvo"
+    },
+    {
+      "item": "masterodflibroportalesmod:bodarita_polvo"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "id": "masterodflibroportalesmod:frasco_bodarita",
+    "count": 1
+  }
+}

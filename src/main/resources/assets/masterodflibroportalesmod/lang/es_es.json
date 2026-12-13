@@ -12,5 +12,8 @@
 
   "block.masterodflibroportalesmod.bodarita_ore": "Mena de bodarita",
   "block.masterodflibroportalesmod.deepslate_bodarita_ore": "Mena de Deepslate de bodarita",
-  "block.masterodflibroportalesmod.mortero": "Mortero"
+  "block.masterodflibroportalesmod.mortero": "Mortero",
+
+  "mensaje.masterodflibroportalesmod.pincel.sin_espacio": "Necesitas un espacio 4x4 sólido",
+  "mensaje.masterodflibroportalesmod.pincel.espacio_valido": "Espacio válido!"
 }
