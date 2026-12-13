@@ -1,5 +1,12 @@
 {
-  "itemGroup.masterodflibroportalesmod": "Example Mod Tab",
-  "block.masterodflibroportalesmod.example_block": "Example Block",
-  "item.masterodflibroportalesmod.example_item": "Example Item"
+  "creativetab.masterodflibroportalesmod.libroportales": "Laura Gallego's Portals",
+
+  "item.masterodflibroportalesmod.bodarita_mineral": "Mineral de bodarita",
+  "item.masterodflibroportalesmod.bodarita_polvo": "Polvo de bodarita",
+  "item.masterodflibroportalesmod.compas": "Compás",
+  "item.masterodflibroportalesmod.frasco_bodarita": "Frasco de bodarita",
+  "item.masterodflibroportalesmod.medidor_vanhar": "Medidor Vanhar",
+  "item.masterodflibroportalesmod.pincel": "Pincel",
+  "item.masterodflibroportalesmod.rasqueta": "Rasqueta",
+  "item.masterodflibroportalesmod.regla": "Regla"
 }
