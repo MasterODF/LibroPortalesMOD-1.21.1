@@ -3,6 +3,9 @@ package net.masterodf.libroportalesmod.block.custom;
 import com.mojang.serialization.MapCodec;
 import net.masterodf.libroportalesmod.item.ModItems;
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -24,6 +27,11 @@ public class MorteroBlock extends Block {
     public static final IntegerProperty MOLIENDA = IntegerProperty.create("molienda", 0, 2);
 
     private static final int CLICS_POR_MINERAL = 3;
+
+    // Cansancio por clic. Cada 4 de cansancio se pierde 1 punto (de saturación o, si no queda, de comida).
+    // 2 muslos = 4 puntos = 16 de cansancio, repartido en 3 clics. Ponemos 5.34 y no 16/3 porque
+    // Minecraft solo resta cuando el cansancio SUPERA 4: con 16 justos, el último punto se quedaría pendiente.
+    private static final float CANSANCIO_POR_CLIC = 5.34F;
 
     public MorteroBlock(Properties properties) {
         super(properties);
@@ -55,6 +63,14 @@ public class MorteroBlock extends Block {
         }
 
         if (!level.isClientSide()) {
+            // Con el hambre a 0 no se puede moler (en creativo el hambre no cuenta)
+            if (player.getFoodData().getFoodLevel() <= 0 && !player.hasInfiniteMaterials()) {
+                player.displayClientMessage(
+                        Component.translatable("mensaje.masterodflibroportalesmod.mortero.sin_fuerzas"), true);
+                // Aun así "consumimos" el clic: si no, el bloque que lleves en la mano se colocaría
+                return ItemInteractionResult.CONSUME;
+            }
+
             if (molienda == 0) {
                 stack.consume(1, player);
             }
@@ -66,9 +82,25 @@ public class MorteroBlock extends Block {
                 level.setBlock(pos, state.setValue(MOLIENDA, 0), Block.UPDATE_ALL);
                 darPolvo(player);
             }
+
+            // Cada clic cansa y suena (null = que lo oigan todos los jugadores cercanos, también quien muele)
+            player.causeFoodExhaustion(CANSANCIO_POR_CLIC);
+            level.playSound(null, pos, SoundEvents.GRINDSTONE_USE, SoundSource.BLOCKS, 1.0F, 1.0F);
         }
 
         return ItemInteractionResult.sidedSuccess(level.isClientSide());
+    }
+
+    // Se llama cuando este bloque deja de estar aquí: roto con lo que sea, explotado, sustituido...
+    @Override
+    protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState newState, boolean movedByPiston) {
+        // Si sigue siendo un mortero (solo ha cambiado MOLIENDA) o lo mueve un pistón, el mineral no se pierde
+        boolean dejaDeSerMortero = !state.is(newState.getBlock());
+        if (dejaDeSerMortero && !movedByPiston && state.getValue(MOLIENDA) > 0) {
+            // Había un mineral a medio moler: lo suelta entero
+            popResource(level, pos, new ItemStack(ModItems.BODARITA_MINERAL.get()));
+        }
+        super.onRemove(state, level, pos, newState, movedByPiston);
     }
 
     private void darPolvo(Player player) {

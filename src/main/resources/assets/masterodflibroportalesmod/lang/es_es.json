@@ -15,5 +15,6 @@
   "block.masterodflibroportalesmod.mortero": "Mortero",
 
   "mensaje.masterodflibroportalesmod.pincel.sin_espacio": "Necesitas un espacio 4x4 sólido",
-  "mensaje.masterodflibroportalesmod.pincel.espacio_valido": "Espacio válido!"
+  "mensaje.masterodflibroportalesmod.pincel.espacio_valido": "Espacio válido!",
+  "mensaje.masterodflibroportalesmod.mortero.sin_fuerzas": "Tienes demasiada hambre para moler"
 }
